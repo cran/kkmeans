@@ -1,11 +1,11 @@
-75a903a1777a9bc2a2df6053ef8e8d20 *DESCRIPTION
+bfa96c73dddd647b437eb3d10fcca9af *DESCRIPTION
 2d7958618a9da37566fdb8b6dee5f688 *NAMESPACE
 ca0dffffe9cdfa19b64775b48bfb0e2c *R/classify_kkmeans.R
 d6cf17b8fd585b3d223176015a584f14 *R/get_kernel_matrix.R
 02264eb9c7ccb633decc1581d81d35f1 *R/get_mknn_dist.R
 9c2e283cdfbd536cc568b766c6cdc024 *R/jump.R
 a140b1a6997967d692726dabbe8c9ae8 *R/kkmeans-package.R
-3ffc8a5ff9c19840efe2f987a5fa25c8 *R/kkmeans.R
+7bbbda50e3727c3c18fd157134a214c4 *R/kkmeans.R
 8a6b60824cb6c1e358033d0b83b3b859 *R/matr.R
 a8e4ebb72726228181a2e892507169a6 *R/zzz.R
 51dbae8a2235b3697878a91f98152fe3 *inst/CITATION
@@ -16,7 +16,6 @@ e5cf33ee115049f771929d3ed02cbfc7 *man/jump_stat.Rd
 d71eae3619bd9cdf137c0fdd8e4804da *man/kkmeans.Rd
 c93d357a2b9d5b9b9aba2bb49a210c1a *man/matr.Rd
 76a290805748f02670563aa1cd6c8353 *src/classify_wrapper.c
-cd3e8cb223b55ccbb0c7050a6daff6c7 *src/estimate.c
 bdc1ab21d4edd1d6fa9505d4d229d55e *src/kcluster.c
 14ecf10f53fc4422191efdf8f3bc5d7c *src/kcluster.h
 db2130e76ef3347e22b42d1445b35127 *src/kernel_wrapper.c
